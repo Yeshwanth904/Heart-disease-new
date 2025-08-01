@@ -1,0 +1,36 @@
+name: disease-prediction
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python version
+  - python=3.9
+  
+  # Core ML and Data Science
+  - pandas>=1.5.0
+  - numpy>=1.21.0
+  - scikit-learn>=1.1.0
+  - matplotlib>=3.5.0
+  - seaborn>=0.11.0
+  
+  # Jupyter Environment
+  - jupyter>=1.0.0
+  - jupyterlab>=3.0.0
+  - ipywidgets>=7.6.0
+  - notebook>=6.4.0
+  
+  # Additional useful packages
+  - tqdm>=4.64.0
+  - plotly>=5.10.0
+  - wordcloud>=1.8.2
+  
+  # Development tools (optional)
+  - black>=22.0.0
+  - flake8>=5.0.0
+  - pytest>=7.0.0
+  
+  # Pip dependencies (if any package is not available via conda)
+  - pip
+  - pip:
+    - plotly-express>=0.4.1
+    - pickle-mixin>=1.0.2
